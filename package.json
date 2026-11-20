@@ -1,0 +1,15 @@
+{
+  "name": "hanktheprank-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "ftp:check": "node tools/ftp.mjs check",
+    "ftp:backup": "node tools/ftp.mjs backup",
+    "ftp:deploy": "node tools/ftp.mjs deploy"
+  },
+  "devDependencies": {
+    "basic-ftp": "5.0.5"
+  }
+}
