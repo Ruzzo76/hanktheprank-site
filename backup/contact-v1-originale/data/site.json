@@ -1,0 +1,982 @@
+{
+  "name": "Hanktheprank",
+  "owner": "Giacomo Ventura",
+  "email": "giacomoventura99@gmail.com",
+  "phone": "+39 340 526 9738",
+  "phoneHref": "+393405269738",
+  "logo": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/HTP_Final-02.webp",
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/giacomoventura/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/hanktheprank.htp/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@HankthePrank."
+    }
+  ],
+  "filters": [
+    {
+      "key": "agency",
+      "label": "Agency"
+    },
+    {
+      "key": "freelancing",
+      "label": "Freelancing"
+    },
+    {
+      "key": "master",
+      "label": "Master"
+    },
+    {
+      "key": "personal-works",
+      "label": "Personal works"
+    }
+  ],
+  "home": [
+    {
+      "slug": "music-videos",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "fideuram",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "loto",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "nightlife",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "sport-2",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "auto",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "sirtel-it",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "day-photographer",
+      "cats": []
+    },
+    {
+      "slug": "signorina-lab",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "render-section",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "pregiudizi",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "problemi-di-coppia",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "rebay",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "le-cronache-ucroniche",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "flaminio-beretta",
+      "cats": [
+        "personal-works"
+      ]
+    },
+    {
+      "slug": "wired",
+      "cats": [
+        "freelancing"
+      ]
+    },
+    {
+      "slug": "san-valentino-con-arcaplanet",
+      "cats": [
+        "agency"
+      ]
+    },
+    {
+      "slug": "rubamatic",
+      "cats": [
+        "agency"
+      ]
+    },
+    {
+      "slug": "app-toscana-salute",
+      "cats": [
+        "agency"
+      ]
+    },
+    {
+      "slug": "21-savage",
+      "cats": [
+        "personal-works"
+      ]
+    },
+    {
+      "slug": "art3",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "sinister-machine",
+      "cats": [
+        "master"
+      ]
+    },
+    {
+      "slug": "travis-scoot",
+      "cats": [
+        "personal-works"
+      ]
+    }
+  ],
+  "about": {
+    "title": "ABOUT ME",
+    "paragraphs": [
+      "Fin da piccolo amavo curiosare ed esplorare il mondo che mi circondava. Ero molto introverso e riflessivo, e per molti apparivo stravagante. Tutti mi additavano come quello perso tra le nuvole e i suoi pensieri, e in effetti era così. Passavo le giornate a guardare cartoni animati, fantasticando costantemente su avventure incredibili e catturando quei momenti per poterli rivivere.",
+      "Crescendo, è maturata anche la mia personalità e la mia intraprendenza, ed è per questo che decisi di intraprendere gli studi in economia. Fu proprio durante il mio percorso di laurea triennale che capii cosa mi appassionava veramente. Entrai a far parte di un’associazione gestita interamente da studenti, che mi indirizzò verso ciò che davvero mi apparteneva: il mondo del video. Riabbracciai ciò che avevo sempre amato, senza aver mai considerato che potesse diventare un lavoro.",
+      "Riscoprii il mio passato e la mia storia nel videomaking e nell’animazione. Penso che sia proprio per questo che ho scelto di fare video: credo che sia il modo migliore per raccontare storie e il mezzo attraverso cui riesco a esprimere al meglio il mio amore per la vita."
+    ],
+    "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/photo_2023-11-01_18-13-47.webp"
+  },
+  "contact": {
+    "title": "CONTACT ME",
+    "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/ALCATEL-copy2-768x1426.webp"
+  },
+  "frame": {
+    "title": "Frame",
+    "images": [
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Cormorano-comune-1-of-1-2-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Cormorano-comune-1-of-1-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/DSCF5883-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Egletta-GArzetta-1-of-1-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-75.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/IMG-20240828-WA0023-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/IMG-20230917-WA0059.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/IMG-20230917-WA0043.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/IMG-20200820-WA0150.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Folaga-1-of-1-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-81.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-82.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-83.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/photo_2022-10-18_01-59-09.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/ROM03202-Enhanced-NR-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/FID0ddd3513-l-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-77.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/Linkedin_master_phioto-76.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/IMG_0257-scaled.webp",
+      "https://hanktheprank.altervista.org/wp-content/uploads/2025/03/FID03550-scaled.webp"
+    ]
+  },
+  "projects": {
+    "21-savage": {
+      "title": "Straight Down?",
+      "subtitle": "PERSONAL WORKS",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/21-savage-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/21-savage-960x960.webp",
+      "desc": [
+        "Reel live di 21 Savage al Rock In Roma.",
+        "Ho documentato il concerto con il mio smartphone, creando un video autentico e coinvolgente.",
+        "Pubblicato pochi giorni dopo, ha ottenuto un ottimo riscontro sui social, dimostrando la capacità di 21."
+      ],
+      "tags": [
+        "PERSONAL WORK",
+        "LIVE CONTENT",
+        "MOTION GRAPHIC",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "2mAe4DRswYo"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "app-toscana-salute": {
+      "title": "App Toscana Salute",
+      "subtitle": null,
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/Unisalute-reegione-toscana_-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/Unisalute-reegione-toscana_-960x960.webp",
+      "desc": [
+        "Video realizzato per promuovere l’app ToscanaSalute di Regione Lombardia.",
+        "Con l’FSE 2.0, un Fascicolo Sanitario Elettronico più completo e sicuro, l’app facilita il rapporto tra cittadini e sanità, permettendo di prenotare visite, consultare esiti e scaricare ricette direttamente dallo smartphone.",
+        "Inoltre, offre ai professionisti sanitari una visione completa della storia clinica dei pazienti, utile in emergenza. Questa soluzione digitale migliora l’efficienza e l’accessibilità dei servizi sanitari in Toscana."
+      ],
+      "tags": [
+        "FREELANCING",
+        "REGIONE LOMBARDIA",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "Hs_HYA7j20k"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "art3": {
+      "title": "THE TRUTH PROJECT",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/Thumbnail_Leica-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/Thumbnail_Leica-960x960.webp",
+      "desc": [
+        "Con Leica, abbiamo creato The Truth Project per dare visibilità alle famiglie LGBTQIA+ in paesi dove non sono accettate.",
+        "Utilizzando la stampa lenticolare, abbiamo realizzato installazioni che cambiano immagine a seconda dell’angolo di visuale: da un lato una famiglia eterosessuale, dall’altro una famiglia omosessuale.",
+        "Queste installazioni, posizionate fuori dai parlamenti, invitano a cambiare prospettiva e vedere il mondo per come è realmente."
+      ],
+      "tags": [
+        "MASTER",
+        "CASE STUDY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "xJ3c3B4dl04"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "auto": {
+      "title": "AUTOMOTIVE",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-5-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-4-960x960.webp",
+      "desc": [
+        "Automotive per me è rispetto per la macchina. Linee, suoni, riflessi: ogni mezzo ha un carattere.",
+        "Cerco di raccontarne la potenza e l’eleganza in movimento, trasformando velocità e design in immagini pulite e incisive."
+      ],
+      "tags": [
+        "LIVE CONTENT",
+        "MOTION GRAPHIC"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "verga-mcqueen"
+      ]
+    },
+    "corticella-brescello": {
+      "title": "Corticella-Brescello",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-2-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-2-960x960.webp",
+      "desc": [],
+      "tags": [
+        "LIVE CONTENT"
+      ],
+      "videos": [
+        "fXqSrsAEgxE"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "davide-messori": {
+      "title": "Davide Messori",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/DAVIDE-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/DAVIDE-960x960.webp",
+      "desc": [
+        "Progetto video realizzato per un consulente finanziario Fideuram , con l’obiettivo di promuovere il suo studio e le sue competenze attraverso un biglietto da visita digitale . Un contenuto pensato per comunicare professionalità, affidabilità e identità personale in modo diretto ed efficace."
+      ],
+      "tags": [
+        "FREELANCING",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "biU98dfNpiA"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "day-photographer": {
+      "title": "Day Photographer",
+      "subtitle": "NIGHT LIFE",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/MALUA-NIGHTLIFE-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/MALUA-NIGHTLIFE-960x960.webp",
+      "desc": [
+        "Un reel che racconta la giornata di un fotografo all’interno di un locale: dagli scatti dietro le quinte ai momenti clou della serata. Ritmo, creatività e passione si intrecciano, mostrando il lavoro, l’energia e le persone che rendono unico ogni evento."
+      ],
+      "tags": [
+        "NIGHT LIFE",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "8pW7JuyneAQ"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "eccentric-vision": {
+      "title": "Eccentric Vision",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/UNBOXINGSUNGLASSES-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/UNBOXINGSUNGLASSES-copy-960x960.webp",
+      "desc": [
+        "Per promuovere il lancio della prima collezione \"Aventura\" del brand Loto Eyewear , ho realizzato una serie di reel studiati per valorizzare l’essenza del prodotto.",
+        "Gli occhiali Loto non sono semplici accessori per vedere, ma veri e propri statement di stile: eccentrici, iconici, pensati per catturare l’attenzione e farsi notare."
+      ],
+      "tags": [
+        "FREELANCING",
+        "NOT TO SEE",
+        "BUT TO BE SEEN"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/UNBOXINGSUNGLASSES-copy.webp",
+          "yt": "SI_iTlrv_3E",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/tapirulan.00_00_11_30.Still001-copy.webp",
+          "yt": "jHifKa0dsG8",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/Renders_prj_puggy.webp",
+          "yt": "GaSIoReqnp8",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/Renders_NEWSPAPER-copy-2.webp",
+          "yt": "4z-ct3mJNw0",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/MAGAZINESUNGLASSES-copy-2.webp",
+          "yt": "h9OG9_g1qfY",
+          "video": null
+        }
+      ],
+      "children": []
+    },
+    "fideuram": {
+      "title": "FIDEURAM",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/fideuramcopy-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/fideuramcopy-copy-960x960.webp",
+      "desc": [
+        "Fideuram è una banca italiana specializzata in consulenza finanziaria, gestione patrimoniale e servizi di private banking , parte del Gruppo Intesa Sanpaolo e riconosciuta tra i principali player nel settore della gestione del risparmio e dei servizi finanziari dedicati a clientela di alto profilo"
+      ],
+      "tags": [
+        "FREELANCING",
+        "FIDEURAM"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "davide-messori",
+        "plenaria-fideuram"
+      ]
+    },
+    "flaminio-beretta": {
+      "title": "Flaminio Beretta",
+      "subtitle": "PERSONAL WORK",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/pisellieagnewllo-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/pisellieagnewllo-960x960.webp",
+      "desc": [
+        "Il documentario racconta la storia di Flaminio Beretta, un uomo di 75 anni che ha vissuto in isolamento nella Val Seriana per 45 anni, senza luce né gas, in una cascina abbandonata e coperta di cenere.",
+        "Non ha messo piede nel paese limitrofo per 27 anni. Insieme ai miei colleghi, abbiamo raccolto una narrazione cruda e triste, che evoca sensazioni di trauma e rassegnazione.",
+        "La vita di Flaminio è segnata da innumerevoli ingiustizie e difficoltà, offrendo uno sguardo intenso sulla sua esperienza di isolamento."
+      ],
+      "tags": [
+        "PERSONAL WORK",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "n3z49Mzjwgc"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "le-cronache-ucroniche": {
+      "title": "Le cronache ucroniche",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/cronache-ucroniche_-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/cronache-ucroniche_-960x960.webp",
+      "desc": [
+        "Per promuovere la seconda stagione di Marvel Loki , abbiamo creato contenuti brandizzati che esplorano come piccoli cambiamenti nei momenti chiave della storia avrebbero alterato il mondo di oggi.",
+        "Due corti animati sono stati pubblicati su YouTube, raccontando origini e timeline alternative per generare interesse e anticipazione per la nuova stagione."
+      ],
+      "tags": [
+        "MASTER",
+        "CASE STUDY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "b8qXmG2nAvo"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "lemonade-partytrip": {
+      "title": "Lemonade",
+      "subtitle": "PARTYTRAVEL",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/09/Lemonade_thumbnail_aftermovie-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/09/Lemonade_thumbnail_aftermovie-copy-960x960.webp",
+      "desc": [
+        "Nell’estate 2025 ho collaborato con Lemonade Party Trip , un’agenzia specializzata nell’organizzazione di viaggi evento. Ho avuto l’opportunità di lavorare a Corfù, all’interno dei locali più rinomati e importanti dell’isola, documentando i momenti indimenticabili dei viaggi di maturità di ragazzi provenienti da tutta Italia.",
+        "Un’esperienza che mi ha permesso di unire lavoro e passione, catturando ogni istante di viaggio unico."
+      ],
+      "tags": [
+        "FREELANCING",
+        "EVENTS"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/09/Lemonade_thumbnail_weeklyreel-copy.webp",
+          "yt": "YyCmuLzLDQ0",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/09/Lemonade_after-movie-2.webp",
+          "yt": "Ha0cwmrSTj8",
+          "video": null
+        }
+      ],
+      "children": []
+    },
+    "loto-sunglasses": {
+      "title": "Loto Sunglasses",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/loto-eywear_thumbnail-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/loto-eywear_thumbnail-960x960.webp",
+      "desc": [
+        "Ho realizzato un video per il nuovo brand di occhiali urban, Loto City Eyewear.",
+        "Loto è un marchio che ispira avventura urbana con occhiali da sole di alta qualità, riflettendo l’energia cittadina.",
+        "Gli occhiali di Loto sono una dichiarazione di stile e un invito all’esplorazione urbana. Il video trasmette i valori del brand, facendo sentire i clienti sicuri e avventurandosi nelle strade delle città."
+      ],
+      "tags": [
+        "FREELANCING",
+        "LOTO"
+      ],
+      "videos": [
+        "JbkRk8SdJoM"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "loto": {
+      "title": "LOTO",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/loto-eywear_thumbnail-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/loto-eywear_thumbnail-960x960.webp",
+      "desc": [
+        "WEARELOTO è un brand di fashion eyewear che fonde musica, lifestyle e design audace , pensato per chi vive esperienze urbane, festival e nightlife.",
+        "I suoi occhiali da sole si distinguono per forme uniche, colori vivaci e un’estetica che celebra individualità, originalità e presenza scenica in ogni contesto"
+      ],
+      "tags": [
+        "FREELANCING",
+        "LOTO",
+        "ILLUSTRATOR"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "eccentric-vision",
+        "loto-sunglasses"
+      ]
+    },
+    "music-videos": {
+      "title": "Music Videos",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/music-videos-macrocategories-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/music-videos-macrocategories-960x960.webp",
+      "desc": [
+        "Realizzo ed edito video musicali per artisti emergenti, curando ogni fase del processo creativo: dall’ideazione visiva alle riprese, fino al montaggio e alla post-produzione.",
+        "Il mio approccio unisce ritmo, estetica e narrazione, con l’obiettivo di valorizzare l’identità dell’artista e tradurre la musica in un linguaggio visivo coerente, contemporaneo e riconoscibile."
+      ],
+      "tags": [
+        "FREELANCING",
+        "MUSIC"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "orion-4freestyle-2",
+        "nasa"
+      ]
+    },
+    "namaqua": {
+      "title": "Namaqua",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-960x960.webp",
+      "desc": [
+        "Video girato durante la notte di Halloween, tra maschere, luci e caos. Ho cercato di catturare il lato più autentico della serata:",
+        "il divertimento spontaneo, i dettagli dei costumi e quell’energia collettiva che trasforma la notte in qualcosa di unico."
+      ],
+      "tags": [
+        "FREELANCING",
+        "LIVE CONTENT"
+      ],
+      "videos": [
+        "qqWPKCwjNf8"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "nasa": {
+      "title": "NASA",
+      "subtitle": "MUSIC VIDEO",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/NASA-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/NASA-copy-960x960.webp",
+      "desc": [
+        "Video musicale per L-Dream , realizzato in collaborazione con Gabriele Corsini.",
+        "Un progetto che fonde immaginario anni ’80 e linguaggio contemporaneo, valorizzando mood, musica e identità dell’artista attraverso un approccio visivo mirato."
+      ],
+      "tags": [
+        "MUSIC VIDEO",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "enE9UXS2exI"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "nightlife": {
+      "title": "NIGHTLIFE",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/visionedigitale_THUNMBNAil-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/visionedigitale_THUNMBNAil-copy-960x960.webp",
+      "desc": [
+        "Riprese e montaggi realizzati durante serate e festival, per raccontare l’energia dell’evento con immagini d’impatto e ritmo coinvolgente."
+      ],
+      "tags": [
+        "FREELANCING",
+        "EVENT"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "namaqua",
+        "spring-break",
+        "lemonade-partytrip"
+      ]
+    },
+    "orion-4freestyle-2": {
+      "title": "Orion 4freestyle",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/MACROORION-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/MACROORION-copy-960x960.webp",
+      "desc": [
+        "Quattro freestyle, un’unica traiettoria: Orion racconta Milano, la sua crescita e il legame con la crew.",
+        "Barre crude, energia condivisa e identità in costruzione: ogni performance è un frammento di strada che diventa visione."
+      ],
+      "tags": [
+        "FREELANCING",
+        "VIDEO DIRECT",
+        "MOTION GRAPHIC",
+        "ILLUSTRATOR"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/ORION_FNy-copy.webp",
+          "yt": null,
+          "video": "https://www.youtube.com/embed/kD25rkS7w8?feature=oembed&autoplay=1&rel=0&controls=0"
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/ORION_DEVASTATEDpsd-copy.webp",
+          "yt": null,
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/ORION_LEMONADE-copy.webp",
+          "yt": "3m_MgviZIi0",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/ORION_DDRE-copy-2.webp",
+          "yt": "JMnTRNKjSqg",
+          "video": null
+        }
+      ],
+      "children": []
+    },
+    "plenaria-fideuram": {
+      "title": "FIDEURAM",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/fideuramcopy-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/fideuramcopy-copy-960x960.webp",
+      "desc": [
+        "Progetto video realizzato per un evento di plenaria Fideuram , dedicato ai temi dell’ innovazione . Un contenuto pensato per supportare la comunicazione dell’evento, valorizzando messaggi chiave, visione futura e identità del brand in un contesto corporate."
+      ],
+      "tags": [
+        "FREELANCING",
+        "PLENARIA"
+      ],
+      "videos": [
+        "tt6DiT4t8VQ"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "pregiudizi": {
+      "title": "Caritas Film",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/caritas-vivono-tra-di-noi_-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/caritas-vivono-tra-di-noi_-960x960.webp",
+      "desc": [
+        "I pregiudizi sono i primi ad accogliere. Il progetto mira a sensibilizzare l’opinione pubblica sui pregiudizi contro gli immigrati, utilizzando un confronto storico.",
+        "Abbiamo affiancato citazioni dalla stampa estera degli anni ’20 riguardanti gli immigrati italiani a immagini di migranti stranieri odierni in Italia.",
+        "Questo parallelo evidenzia come anche gli italiani siano stati vittime di pregiudizi simili, promuovendo empatia e comprensione verso gli immigrati attuali."
+      ],
+      "tags": [
+        "MASTER",
+        "CASE STUDY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "T7wu2j0wfEo"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "problemi-di-coppia": {
+      "title": "Problemi di Coppia",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/loto-eywear_thumbnail-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/loto-eywear_thumbnail-copy-960x960.webp",
+      "desc": [
+        "Problemi di coppia affronta l’insostenibile livello di inquinamento atmosferico a Milano e la resistenza delle persone a rinunciare all’auto.",
+        "Nonostante i vantaggi della bicicletta, molti preferiscono la \"comodità\" della macchina. Il progetto prevede la realizzazione di un video di 60 secondi che racconta la fine della relazione tra un business man e la sua \"congiunta\", rivelando alla fine che si tratta della sua macchina. Il video mira a sensibilizzare il pubblico sull’uso della bicicletta per migliorare la qualità dell’aria."
+      ],
+      "tags": [
+        "MASTER",
+        "CASE STUDY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "u6JwaJbItSQ"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "rebay": {
+      "title": "REBAY",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/rebay-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/rebay-960x960.webp",
+      "desc": [
+        "ReBay è una nuova sezione del sito originale di eBay, dove le persone possono noleggiare vestiti o qualsiasi altro oggetto. Dopo l’acquisto dell’oggetto, gli acquirenti potranno scoprire la storia dietro di esso e scrivere la propria una volta terminato il periodo di noleggio.",
+        "Abbiamo installato una serie di pop-up in diverse università britanniche per far vivere agli studenti l’esperienza della prova virtuale. ReBay è già presente su tutti i social media, dove le persone possono condividere i loro oggetti preferiti e diventare parte della nostra comunità.",
+        "La parte interessante è che è disponibile una prova virtuale per \"indossare\" gli oggetti prima del noleggio, offrendo un’esperienza innovativa per scegliere gli articoli."
+      ],
+      "tags": [
+        "MASTER",
+        "CASE STUDY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "fvCVn0OKSZs"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "render-section": {
+      "title": "3D Renders",
+      "subtitle": "AGENCY",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/logo-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/logo-960x960.webp",
+      "desc": [
+        "Per perfezionare le mie competenze nel motion design, ho seguito un corso online su Cinema 4D , durante il quale ho realizzato diverse creazioni che riflettono il mio percorso di apprendimento e sperimentazione."
+      ],
+      "tags": [
+        "MOTION",
+        "CINEMA 4D",
+        "REDSHIFT",
+        "ACADEMIC TASKS"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/goldberg-copy.webp",
+          "yt": "QQoWv1UZD6E",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/Renders_prj_puggy-copy.webp",
+          "yt": "qJgL0eHdk6M",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/3d-crab.webp",
+          "yt": "KJQKNE7_UfI",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2025/01/husle-and-bustle_thumbnail-copy.webp",
+          "yt": "de3U_ORH73Q",
+          "video": null
+        }
+      ],
+      "children": []
+    },
+    "rubamatic": {
+      "title": "Rubamatic",
+      "subtitle": "AGENCY",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/rubamatic1-1-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/rubamatic1-1-960x960.webp",
+      "desc": [
+        "Ho realizzato diversi rubamatic per presentazioni interne in agenzia, dedicati ai clienti EON, Alfasigma e UniCredit.",
+        "Questi video sintetici e accattivanti sono stati progettati per supportare la comunicazione interna con il cliente."
+      ],
+      "tags": [
+        "AGENCY",
+        "RUBAMATIC",
+        "ILLUSTRATOR"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/rubamatic4.webp",
+          "yt": "fsYwVN1U-T0",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/rubamatic3.webp",
+          "yt": "rIL1oIdm7f8",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/rubamatic1-1.webp",
+          "yt": "yOSPiAnmuLM",
+          "video": null
+        }
+      ],
+      "children": []
+    },
+    "san-valentino-con-arcaplanet": {
+      "title": "San Valentino Con Arcaplanet",
+      "subtitle": "AGENCY",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/san-valentino-arcaplanet-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/san-valentino-arcaplanet-960x960.webp",
+      "desc": [
+        "Per San Valentino, ho realizzato un video reel divertente e ironico per Arcaplanet, con l’obiettivo di ricordare l’importanza del benessere dei nostri amici animali anche durante la festa.",
+        "Il video è stato pubblicato sui vari canali dell’azienda, aumentando l’engagement e sensibilizzando il pubblico sull’attenzione da dedicare agli animali in ogni occasione."
+      ],
+      "tags": [
+        "AGENCY",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "GuwKzJY15B4"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "signorina-lab": {
+      "title": "Signorina Lab",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/sioingorina-lab-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/01/sioingorina-lab-960x960.webp",
+      "desc": [
+        "Video promozionale per Signorina Lab , brand fashion, ispirato allo stile della bella vita italiana .",
+        "Un racconto visivo elegante e luminoso, progettato per esaltare il prodotto e trasmettere un immaginario di lifestyle contemporaneo e raffinato."
+      ],
+      "tags": [
+        "FREELANCING",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "MPgPSxBOsmQ"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "sinister-machine": {
+      "title": "Sinister Machine",
+      "subtitle": "MASTER",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/sinistermachine-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/sinistermachine-960x960.webp",
+      "desc": [
+        "In una caffetteria, uno studente bagnato fradicio si scontra con una macchinetta per bibite che sembra avere vita propria.",
+        "Tra frustrazione e incredulità, si sviluppa un dialogo surreale. Scopri cosa accade quando la realtà si distorce.",
+        "Ho realizzato questo corto surrealistico con l’aiuto dei professori e professionisti della Scuola Mohole di Milano, dove ho frequentato un corso di Production in Filmmaking.",
+        "Un ringraziamento speciale alla mia classe che mi ha particolarmente aiutato a realizzare questa mia idea."
+      ],
+      "tags": [
+        "MASTER",
+        "FILM MAKING",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "GeJJ5A-Cmzk"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "sirtel-it": {
+      "title": "SIRTEL.IT",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-1-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/san-valentino-arcaplanet-copy-3-960x960.webp",
+      "desc": [
+        "Progetto realizzato per Sirtel, pensato per una presentazione rivolta agli stakeholder di un’azienda logistica.",
+        "Un contenuto visivo che unisce due realtà diverse, costruendo un linguaggio comune per facilitare comprensione, dialogo e integrazione tra tecnologia e logistica."
+      ],
+      "tags": [
+        "FREELANCING",
+        "MOTION GRAPHIC"
+      ],
+      "videos": [
+        "f1Ga-PL6x58"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "sport-2": {
+      "title": "Sports",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/sport-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2026/04/sport-copy-960x960.webp",
+      "desc": [
+        "Lo sport per me è vissuto prima ancora che raccontato.",
+        "Dal calcio al basket, entro nel ritmo della partita e cerco quei momenti veri: tensione, istinto, esplosioni di energia. Il mio lavoro nasce da lì, trasformando ciò che succede in campo in immagini dinamiche e autentiche."
+      ],
+      "tags": [
+        "LIVE CONTENT",
+        "MOTION GRAPHIC"
+      ],
+      "videos": [],
+      "gallery": [],
+      "children": [
+        "corticella-brescello"
+      ]
+    },
+    "spring-break": {
+      "title": "Spring Break",
+      "subtitle": "NIGHTLIFE",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/volleball-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2025/07/volleball-copy-960x960.webp",
+      "desc": [
+        "Video girato d’estate sul lungomare di Riccione, durante lo Spring Break all’Hyperspace: luci, musica e folla in festa si fondono con il mare. Un racconto visivo di energia, libertà e divertimento."
+      ],
+      "tags": [
+        "FREELANCING",
+        "NIGHT LIFE"
+      ],
+      "videos": [
+        "v5fXvPe9mhw"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "travis-scoot": {
+      "title": "IDAYS TRAVIS SCOOT",
+      "subtitle": "PERSONAL WORK",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/trevis_scoott_thumbnail1_crt_1X1-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/08/trevis_scoott_thumbnail1_crt_1X1-960x960.webp",
+      "desc": [
+        "Ho catturato l’essenza del concerto di Travis Scott agli IDAYS, interamente con il mio telefono.",
+        "Tutto è spontaneo e reale, come l’ho vissuto io, per portare la vera energia dell’evento.",
+        "Pubblicato subito dopo il concerto, il video ha avuto un grande successo sui social, grazie anche alla sua autenticità."
+      ],
+      "tags": [
+        "PERSONAL WORK",
+        "LIVE CONTENT",
+        "MOTION GRAPHIC",
+        "ILLUSTRATOR"
+      ],
+      "videos": [
+        "2mAe4DRswYo"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "verga-mcqueen": {
+      "title": "VERGA MCQUEEN",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/07/mcqueencopy-copy-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/07/mcqueencopy-copy-960x960.webp",
+      "desc": [],
+      "tags": [
+        "LIVE CONTENT",
+        "MOTION GRAPHIC"
+      ],
+      "videos": [
+        "hcW5NZk3XBo"
+      ],
+      "gallery": [],
+      "children": []
+    },
+    "wired": {
+      "title": "Wired",
+      "subtitle": "FREELANCING",
+      "cover": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/EY-Pleasurepalace_DarioB_02082024_R8rainbytheparadise-1-960x960.webp",
+      "thumb": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/EY-Pleasurepalace_DarioB_02082024_R8rainbytheparadise-1-960x960.webp",
+      "desc": [
+        "Per promuovere l’uscita del nuovo album \"Wired\" della band emergente Pleasure Palace, ho creato un canvas utilizzando la copertina dell’album.",
+        "Il canvas è stato pubblicato su vari social media e su Spotify, contribuendo a generare interesse e visibilità per il lancio dell’album."
+      ],
+      "tags": [
+        "FREELANCING",
+        "ILLUSTRATOR"
+      ],
+      "videos": [],
+      "gallery": [
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/EY-Pleasurepalace_DarioB_02082024_R8rainbytheparadise2.webp",
+          "yt": "wnumZuYCJYw",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/EY-Pleasurepalace_DarioB_02082024_R8rainbytheparadise-1.webp",
+          "yt": "dTeKSIue8Nc",
+          "video": null
+        },
+        {
+          "image": "https://hanktheprank.altervista.org/wp-content/uploads/2024/09/EY-Pleasurepalace_DarioB_02082024_R8rainbytheparadise3.webp",
+          "yt": "3pv7nIBqOaU",
+          "video": null
+        }
+      ],
+      "children": []
+    }
+  }
+}
