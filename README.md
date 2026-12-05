@@ -19,10 +19,9 @@ Ricostruzione in HTML/CSS/JS statico di https://hanktheprank.altervista.org/
 - I video usano `youtube-nocookie.com` e il sito non usa cookie propri, quindi il banner cookie non serve.
 
 ## Pubblicazione automatica
-Ogni push sul ramo `main` mette online le modifiche. GitHub Actions (`.github/workflows/deploy.yml`) rigenera le pagine e carica via FTP su Altervista solo i file cambiati. L'avanzamento si vede nella tab **Actions** del repository. Da lì il deploy si può anche rilanciare a mano ("Run workflow").
+Il sito è ospitato su Netlify, collegato a questo repository. Ogni push sul ramo `main` mette online le modifiche in meno di un minuto. La configurazione sta in `netlify.toml`: Netlify rigenera le pagine (`node tools/build.mjs --offline`) e pubblica la cartella `site/`. Le Pull Request ricevono anche un'anteprima su un indirizzo temporaneo.
 
-- Serve il secret `FTP_PASSWORD` (la password del pannello Altervista) in Settings → Secrets and variables → Actions.
-- Le immagini nuove vanno salvate in `site/assets/img/` e incluse nel commit: il deploy non scarica immagini da URL esterni.
+- Le immagini nuove vanno salvate in `site/assets/img/` e incluse nel commit: la pubblicazione non scarica immagini da URL esterni.
 
 ## Lavorare in due
 1. Clona il progetto: `git clone https://github.com/Ruzzo76/hanktheprank-site.git`

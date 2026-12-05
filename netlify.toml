@@ -1,0 +1,7 @@
+# Configurazione Netlify: a ogni push su main rigenera le pagine e pubblica la cartella site/.
+[build]
+  command = "node tools/build.mjs --offline"
+  publish = "site"
+
+[build.environment]
+  NODE_VERSION = "20"
