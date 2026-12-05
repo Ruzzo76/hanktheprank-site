@@ -1,0 +1,16 @@
+# Vecchi indirizzi del sito WordPress che nel sito nuovo non esistono (301 = spostato definitivamente)
+/home/*                                    /                        301
+/category/agency/*                         /#agency                 301
+/category/master/*                         /#master                 301
+/category/personal-works/*                 /#personal-works         301
+/category/freelancing/automotive/*         /auto/                   301
+/category/freelancing/fideuram/*           /fideuram/               301
+/category/freelancing/loto/*               /loto/                   301
+/category/freelancing/music-videos/*       /music-videos/           301
+/category/freelancing/nightlife/*          /nightlife/              301
+/category/freelancing/*                    /#freelancing            301
+/author/*                                  /about/                  301
+/font/*                                    /                        301
+/font-2/*                                  /                        301
+/feed/*                                    /                        301
+/wp-content/uploads/*                      /                        301

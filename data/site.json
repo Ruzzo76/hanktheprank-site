@@ -1,5 +1,6 @@
 {
   "name": "Hanktheprank",
+  "siteUrl": "https://hanktheprank.netlify.app",
   "owner": "Giacomo Ventura",
   "email": "giacomoventura99@gmail.com",
   "phone": "+39 340 526 9738",
@@ -980,5 +981,67 @@
       ],
       "children": []
     }
-  }
+  },
+  "redirects": [
+    [
+      "/home/*",
+      "/"
+    ],
+    [
+      "/category/agency/*",
+      "/#agency"
+    ],
+    [
+      "/category/master/*",
+      "/#master"
+    ],
+    [
+      "/category/personal-works/*",
+      "/#personal-works"
+    ],
+    [
+      "/category/freelancing/automotive/*",
+      "/auto/"
+    ],
+    [
+      "/category/freelancing/fideuram/*",
+      "/fideuram/"
+    ],
+    [
+      "/category/freelancing/loto/*",
+      "/loto/"
+    ],
+    [
+      "/category/freelancing/music-videos/*",
+      "/music-videos/"
+    ],
+    [
+      "/category/freelancing/nightlife/*",
+      "/nightlife/"
+    ],
+    [
+      "/category/freelancing/*",
+      "/#freelancing"
+    ],
+    [
+      "/author/*",
+      "/about/"
+    ],
+    [
+      "/font/*",
+      "/"
+    ],
+    [
+      "/font-2/*",
+      "/"
+    ],
+    [
+      "/feed/*",
+      "/"
+    ],
+    [
+      "/wp-content/uploads/*",
+      "/"
+    ]
+  ]
 }

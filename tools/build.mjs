@@ -284,8 +284,45 @@ async function write(rp, html) {
 
 const outputs = [["index.html", homePage()], ["about/index.html", aboutPage()], ["contacts/index.html", contactPage()], ["frame/index.html", framePage()]];
 for (const slug of Object.keys(P)) outputs.push([`${slug}/index.html`, projectPage(slug)]);
-for (const [rp, html] of outputs) await write(rp, html);
+// SEO: indirizzo canonico di ogni pagina (siteUrl in data/site.json)
+const SITE = data.siteUrl.replace(/\/$/, "");
+const pageUrl = (rp) => `${SITE}/${rp.replace(/index\.html$/, "")}`;
+for (const [rp, html] of outputs) {
+  const url = pageUrl(rp);
+  await write(rp, html.replace("</head>", `<link rel="canonical" href="${url}">\n<meta property="og:url" content="${url}">\n</head>`));
+}
 console.log(`✓ ${outputs.length} pagine generate in site/`);
+
+// sitemap, robots, redirect dai vecchi indirizzi WordPress, pagina 404
+await write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${outputs.map(([rp]) => `  <url><loc>${pageUrl(rp)}</loc></url>`).join("\n")}
+</urlset>
+`);
+await write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+await write("_redirects", `# Vecchi indirizzi del sito WordPress che nel sito nuovo non esistono (301 = spostato definitivamente)
+${data.redirects.map(([from, to]) => `${from.padEnd(42)} ${to.padEnd(24)} 301`).join("\n")}
+`);
+await write("404.html", `<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagina non trovata - ${esc(data.name)}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/${localImg(data.logo)}">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<main id="content" class="notfound">
+  <a class="logo" href="/" aria-label="${esc(data.name)} — home"><img src="/${localImg(data.logo)}" alt="${esc(data.name)}" width="553" height="612"></a>
+  <h1>404</h1>
+  <p>Questa pagina non esiste o è stata spostata.</p>
+  <a class="btn btn--solid" href="/">Torna ai lavori</a>
+</main>
+</body>
+</html>
+`);
 
 // assets (after pages, so assetMap is complete)
 const jobs = [...assetMap.entries()].map(([u, d]) => [u, d]);
