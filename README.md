@@ -15,7 +15,7 @@ Ricostruzione in HTML/CSS/JS statico di https://hanktheprank.altervista.org/
 
 ## Note
 - Gli URL sono gli stessi del vecchio sito (`/wired/`, `/about/`, …).
-- Il form contatti invia i messaggi tramite FormSubmit (gratuito, senza account) all'indirizzo in `contact.formEndpoint` di `data/site.json`. **Al primo invio dal sito online arriva un'email di attivazione a quell'indirizzo: va confermata, altrimenti i messaggi non vengono consegnati.** Se l'invio fallisce, il visitatore vede un link per mandare il messaggio con il proprio programma di posta.
+- Il form contatti usa Netlify Forms. I messaggi si vedono in Netlify nella sezione **Forms**; l'email che li riceve si imposta in **Forms > Submission notifications**, non nel codice. Funziona solo sul sito online. Se l'invio fallisce, il visitatore vede un link per mandare il messaggio con il proprio programma di posta.
 - I video usano `youtube-nocookie.com` e il sito non usa cookie propri, quindi il banner cookie non serve.
 
 ## Pubblicazione automatica

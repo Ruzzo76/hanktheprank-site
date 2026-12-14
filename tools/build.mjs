@@ -214,7 +214,8 @@ function contactPage() {
       <p class="contact__lead">${esc(c.intro)}</p>
     </header>
 
-    <form id="contact-form" class="contact-form" action="${esc(c.formEndpoint)}" method="post" data-email="${esc(data.email)}" novalidate>
+    <form id="contact-form" class="contact-form" name="contatti" method="post" data-netlify="true" netlify-honeypot="bot-field" data-email="${esc(data.email)}" novalidate>
+        <input type="hidden" name="subject" value="Nuovo messaggio dal sito Hanktheprank (%{submissionId})">
         <div class="field">
           <label for="f-name">Nome</label>
           <input id="f-name" name="name" required autocomplete="name" placeholder="Come ti chiami?">
@@ -230,7 +231,7 @@ function contactPage() {
           <textarea id="f-msg" name="message" rows="5" required maxlength="2000" placeholder="Di cosa hai bisogno? Tempi, budget, idee…"></textarea>
           <p class="field__error" id="f-msg-err"></p>
         </div>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input class="hp" type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="contact-form__foot">
           <button type="submit" class="btn btn--solid"><span class="btn__label">Invia messaggio</span>${ARROW}</button>
           <p class="form-note" role="status" aria-live="polite"></p>

@@ -92,7 +92,7 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !box.hidden) closeBox(); });
   }
 
-  // ---- contact form: sends through FormSubmit (no backend needed), falls back to mailto ----
+  // ---- contact form: sends through Netlify Forms (recipient set in the Netlify dashboard), falls back to mailto ----
   const form = document.getElementById("contact-form");
   if (form) {
     const note = form.querySelector(".form-note");
@@ -147,19 +147,23 @@
       e.preventDefault();
       const ok = inputs.map(check).every(Boolean);
       if (!ok) { inputs.find((i) => !i.validity.valid).focus(); return; }
-      if (form.elements._honey.value) return; // bot
+      if (form.elements["bot-field"].value) return; // bot
 
       const d = { name: form.elements.name.value.trim(), email: form.elements.email.value.trim(), message: msg.value.trim() };
       btn.setAttribute("aria-busy", "true"); btn.disabled = true; btnLabel.textContent = "Invio in corso…";
       setNote("", "");
       try {
-        const res = await fetch(form.action, {
+        // Netlify Forms exists only on the published site: never report a fake success locally
+        if (location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname)) throw new Error("form attivo solo sul sito online");
+        const body = new URLSearchParams(new FormData(form));
+        body.set("form-name", form.getAttribute("name"));
+        Object.entries(d).forEach(([k, v]) => body.set(k, v));
+        const res = await fetch("/", {
           method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ ...d, _subject: `Nuovo messaggio dal sito — ${d.name}`, _replyto: d.email, _template: "table", _captcha: "false" }),
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: body.toString(),
         });
-        const json = await res.json().catch(() => ({}));
-        if (!res.ok || String(json.success) !== "true") throw new Error(json.message || res.status);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         form.classList.add("is-sent");
         setNote(`Grazie ${d.name}, messaggio inviato! Ti rispondo al più presto.`, "ok");
         if (phone) { phone.classList.add("is-sent"); smsTitle.textContent = "Inviato ✓"; }
